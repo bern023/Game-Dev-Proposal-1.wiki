@@ -50,3 +50,6 @@ A game will end at twenty minutes and the score will be calculated.
 ![Pause Screen](https://github.com/user-attachments/assets/150ada6e-dade-4adf-814c-64ab1030fb99)
 ### Game Play Screen
 ![Gameplay Screen](https://github.com/user-attachments/assets/1081c94c-987b-4924-8ef8-d5b74007e4d9)
+## Game controls 
+Spacebar to shoot projectiles, Arrow keys to move left or right.
+
